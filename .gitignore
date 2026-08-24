@@ -1,0 +1,15 @@
+# Ignore OpenFOAM time directories (except 0)
+[1-9]*
+0.*
+
+# Ignore parallel processing folders
+processor*
+
+# Ignore mesh generation and post-processing heavy files
+*.obj
+*.msh
+*.vtk
+postProcessing/
+
+# Ignore MATLAB temporary files
+*.asv
